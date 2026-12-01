@@ -1,1 +1,1 @@
-i don't like computer
+computer is okay 
